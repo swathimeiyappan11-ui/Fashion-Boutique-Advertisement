@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, white, white);
+}
+/* Poster */
+.poster {
+  width: 720px;
+  margin: 30px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  background: white;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.poster:hover {
+  transform: scale(1.02);
+}
+
+/* Top section */
+.top-section {
+  position: relative;
+}
+
+.top-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  filter: brightness(85%);
+  margin-top: 15px;
+}
+
+/* Vertical text */
+.side-text {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background: #1f4d50;
+  color: #ff8c00;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  padding: 25px 15px;
+  font-weight: bold;
+  letter-spacing: 6px;
+  font-size: 18px;
+}
+
+/* Content */
+.content {
+  padding: 45px 30px;
+  background: white;
+}
+
+/* Script font */
+.script {
+  font-family: 'Great Vibes', cursive;
+  color: #ff8c00;
+  font-size: 45px;
+}
+
+/* Main */
+.main {
+  font-size: 75px;
+  font-weight: 800;
+  color: #3a1d0f;
+  letter-spacing: 2px;
+}
+
+/* Offer Box */
+.offer-box {
+  display: inline-block;
+  background: linear-gradient(45deg, #ff4b2b, #ff8c00);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  margin: 15px 0;
+  box-shadow: 0 5px 15px rgba(255, 100, 0, 0.4);
+  animation: pulse 1.5s infinite;
+}
+
+/* Animation */
+@keyframes pulse {
+  50% { transform: scale(1.05); }
+}
+
+/* Sub text */
+.sub {
+  font-size: 16px;
+  color: #555;
+  font-family: cursive;
+}
+
+/* Arrows */
+.arrows span {
+  color: #ff8c00;
+  font-size: 28px;
+  margin: 0 3px;
+}
+
+/* Date */
+.date {
+  margin-top: 15px;
+  font-weight: 600;
+  color: #3a1d0f;
+}
+
+/* Footer */
+.footer {
+  background: #1f4d50;
+  color: white;
+  padding: 15px;
+  font-size: 14px;
+}
+
+/* Extra offers */
+.extra-offers p {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+/* Address styling */
+.footer {
+  background: #1f4d50;
+  color: white;
+  padding: 20px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
